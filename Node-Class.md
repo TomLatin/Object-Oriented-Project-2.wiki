@@ -32,5 +32,5 @@ This parameter is designed for programmers to help us with the algorithms.
 -There is a method getInfo
 -There is a method setInfo
 
-Another method that a node has is toString, which prints string that have all the data of the node.For example:
-key: 3,point: 1.0,2.0,0.0,weight: 0.0,info: ,tag: 0
+ Another method that a node has is toString, which prints string that have all the data of the node.For example:
+ key: 3,point: 1.0,2.0,0.0,weight: 0.0,info: ,tag: 0
