@@ -1,5 +1,9 @@
 ## Node class:
 
+There are two constructor:
+* A constructor that accepts parameters,the parameters are key and point.
+* Copy constructor of a node
+
 This class represents the vertices, when each vertex has the following properties:
 * Key:
 An integer representing the "ID" of the vertex. The key must be unique, meaning there must be no more vertex in the graph with the same key.
