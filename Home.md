@@ -11,10 +11,10 @@ For more information:
 * https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)
 ### Here are the departments that build our graph:
 #### Node class:
-This class represents the vertices
+This class represents the vertices,for more information see the page Node class in our Wiki.
 
 #### Edge class:
-This class represents the edges,for more information see the page  Edge class in our Wiki.
+This class represents the edges,for more information see the page Edge class in our Wiki.
 
 ####  DGraph class:
 This class is designed to build a graph  that is both directed and weighted, by adding nodes and edges.
