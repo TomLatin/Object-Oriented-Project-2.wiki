@@ -14,10 +14,11 @@ For more information:
 This class represents the vertices
 
 #### Edge class:
-This class represents the edges
+This class represents the edges,for more information see the page  Edge class in our Wiki.
 
 ####  DGraph class:
 This class is designed to build a graph  that is both directed and weighted, by adding nodes and edges.
+for more information see the page DGraph class in our Wiki.
 
 ####  GUI class:
 
